@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lakeside Detailing — Mobile Boat Detailing</title>
+  <meta name="description" content="Lakeside Detailing: Mobile boat detailing — wash, wax, oxidation removal, toon cleaning. We come to your dock, driveway or storage." />
+  <meta name="theme-color" content="#0a74a6"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230a74a6'/><text x='50' y='58' font-size='40' text-anchor='middle' fill='white' font-family='Arial'>LD</text></svg>">
+
+  <style>
+    :root{
+      --accent:#0a74a6;
+      --accent-2:#0f9bd7;
+      --dark:#012028;
+      --muted:#6b6b6b;
+      --card:#ffffff;
+      --radius:10px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color-scheme: light;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#f4fbff 0%, #ffffff 100%); color:var(--dark); -webkit-font-smoothing:antialiased}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 20px; gap:12px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+    .title{font-weight:700;font-size:18px}
+    .tag{font-size:12px;color:var(--muted)}
+    .cta{display:flex;gap:8px;align-items:center}
+    .btn{
+      background:var(--accent); color:white; border:none; padding:10px 14px;border-radius:8px;font-weight:600;text-decoration:none;display:inline-block;
+      box-shadow: 0 6px 18px rgba(10,116,166,0.14);
+    }
+    .btn.secondary{background:transparent;color:var(--accent);border:1px solid rgba(10,116,166,0.12);box-shadow:none}
+
+    main{padding:18px;max-width:1100px;margin:0 auto}
+    .hero{
+      background:linear-gradient(90deg, rgba(10,116,166,0.06), rgba(15,155,215,0.03));
+      padding:22px;border-radius:12px;display:flex;flex-direction:column;gap:14px;
+    }
+    .hero-row{display:flex;gap:18px;align-items:center}
+    .hero h1{margin:0;font-size:24px}
+    .hero p{margin:0;color:var(--muted)}
+    .badges{display:flex;gap:8px;flex-wrap:wrap}
+    .badge{background:white;padding:8px 10px;border-radius:8px;font-weight:600;border:1px solid rgba(0,0,0,0.04)}
+    .services{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px}
+    .card{background:var(--card);padding:12px;border-radius:12px;box-shadow: 0 6px 20px rgba(12,40,50,0.03);border:1px solid rgba(10,116,166,0.03)}
+    .service-title{font-weight:700;margin-bottom:6px}
+    .price{font-weight:700;color:var(--accent);margin-top:6px}
+    .tips{display:grid;gap:10px;margin-top:12px}
+    .two-col{display:grid;grid-template-columns:1fr 360px;gap:16px;margin-top:18px}
+    .contact-card{position:sticky;top:16px;}
+    .contact-card .big{font-size:20px;font-weight:800}
+    .muted{color:var(--muted);font-size:14px}
+    footer{margin-top:28px;padding:18px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* yard sign CTA */
+    .yard{
+      display:flex;align-items:center;justify-content:space-between;padding:12px;border-radius:10px;border:2px dashed rgba(10,116,166,0.08);gap:12px;background:linear-gradient(0deg, rgba(255,255,255,0.9), rgba(255,255,255,0.76));
+    }
+
+    form{display:flex;flex-direction:column;gap:10px}
+    input, textarea{padding:10px;border-radius:8px;border:1px solid rgba(0,0,0,0.06);font-size:14px}
+    textarea{min-height:120px;resize:vertical}
+    .small{font-size:13px;color:var(--muted)}
+
+    /* responsive */
+    @media (max-width:900px){
+      .services{grid-template-columns:1fr}
+      .two-col{grid-template-columns:1fr}
+      .logo{width:48px;height:48px}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo" aria-hidden="true">LD</div>
+    <div>
+      <div class="title">Lakeside Detailing</div>
+      <div class="tag">Mobile Boat Detailing • We come to you</div>
+    </div>
+  </div>
+
+  <div class="cta">
+    <a class="btn" href="tel:REPLACE_YOUR_PHONE">Call: REPLACE_YOUR_PHONE</a>
+    <a class="btn secondary" href="#contact">Book</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero-row">
+      <div style="flex:1">
+        <h1 id="hero-heading">Mobile Boat Detailing — Wash • Wax • Restore</h1>
+        <p class="muted">We come to your dock, driveway, or storage — winter & spring-ready packages.</p>
+        <div class="badges" style="margin-top:10px">
+          <div class="badge">Wash & Wax</div>
+          <div class="badge">Oxidation Removal</div>
+          <div class="badge">Toon Cleaning</div>
+          <div class="badge">Interior Deep Clean</div>
+        </div>
+      </div>
+
+      <div style="min-width:220px;text-align:right">
+        <div style="font-size:14px;color:var(--muted)">Special</div>
+        <div style="font-weight:800;font-size:20px;color:var(--accent);margin-top:6px">Winter Protection Packages</div>
+        <div style="margin-top:12px">
+          <a class="btn" href="tel:REPLACE_YOUR_PHONE">Call/Text REPLACE_YOUR_PHONE</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- rotating line for seasonal urgency -->
+    <div style="font-size:14px;color:var(--muted);margin-top:6px" id="season-line">
+      Winter weather is here — protect your boat before damage starts.
+    </div>
+
+    <div class="yard" style="margin-top:12px">
+      <div>
+        <div style="font-weight:800">MOBILE BOAT DETAILING</div>
+        <div class="muted">Wash • Wax • Oxidation Removal • Toon Cleaning</div>
+      </div>
+      <div style="text-align:right">
+        <div style="font-weight:900;font-size:20px">REPLACE_YOUR_PHONE</div>
+        <div class="muted">We come to you — book now</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="two-col">
+    <div>
+      <section class="services" aria-labelledby="services-heading">
+        <h2 id="services-heading" style="grid-column:1 / -1; margin:0 0 6px 0">Our Services</h2>
+
+        <div class="card">
+          <div class="service-title">Wash & Wax</div>
+          <div class="muted">Gentle hand wash, bug/debris removal, premium sealant or wax for UV protection.</div>
+          <div class="price">Starting at $XX</div>
+        </div>
+
+        <div class="card">
+          <div class="service-title">Oxidation Removal</div>
+          <div class="muted">Compounding and polishing to restore faded gelcoat and improve shine.</div>
+          <div class="price">Call for quote</div>
+        </div>
+
+        <div class="card">
+          <div class="service-title">Toon Cleaning & Brightening</div>
+          <div class="muted">Aluminum toon brightening and protection — removes stains and road salt remnants.</div>
+          <div class="price">Starting at $XX</div>
+        </div>
+
+        <div class="card">
+          <div class="service-title">Interior Deep Clean</div>
+          <div class="muted">Vacuum, wipe, mildew prevention and fabric treatment.</div>
+          <div class="price">Starting at $XX</div>
+        </div>
+
+        <div class="card" style="grid-column:1 / -1">
+          <div class="service-title">Seasonal Packages</div>
+          <div class="muted">Winter protection, spring prep, and full-detail packages. Ask about multi-boat discounts.</div>
+        </div>
+      </section>
+
+      <section style="margin-top:16px">
+        <h3 style="margin:0 0 8px 0">Quick Winter Care Tips</h3>
+        <div class="tips">
+          <div class="card small">
+            <strong>Keep it clean.</strong><div class="muted">A mid-winter wash prevents grime build-up and oxidation.</div>
+          </div>
+          <div class="card small">
+            <strong>Wax for protection.</strong><div class="muted">A solid wax or sealant reduces UV and moisture damage.</div>
+          </div>
+          <div class="card small">
+            <strong>Check covers monthly.</strong><div class="muted">Wind & storms can loosen straps — water leaks lead to mold.</div>
+          </div>
+          <div class="card small">
+            <strong>Protect your toons.</strong><div class="muted">Aluminum brightening keeps launches easy in spring.</div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <aside class="contact-card card" id="contact" aria-labelledby="contact-heading">
+      <h3 id="contact-heading" style="margin-top:0">Book Mobile Detailing</h3>
+      <div class="big">REPLACE_YOUR_PHONE</div>
+      <div class="muted" style="margin-bottom:10px">Call or text for fastest response — we come to you.</div>
+
+      <form id="booking" action="mailto:REPLACE_YOUR_EMAIL?subject=Booking%20Request%20-%20Lakeside%20Detailing" method="post" enctype="text/plain" onsubmit="return validateForm()">
+        <label class="small">Name</label>
+        <input id="name" name="Name" placeholder="Your name" required>
+
+        <label class="small">Phone or Email</label>
+        <input id="contactinfo" name="Contact" placeholder="Phone or email" required>
+
+        <label class="small">Service Needed</label>
+        <input id="service" name="Service" placeholder="e.g. Wash & Wax" required>
+
+        <label class="small">Notes / Location</label>
+        <textarea id="notes" name="Notes" placeholder="Dock address or storage location"></textarea>
+
+        <button type="submit" class="btn">Send Booking Request</button>
+        <div class="small muted" style="margin-top:6px">Or <a href="tel:REPLACE_YOUR_PHONE">call/text REPLACE_YOUR_PHONE</a></div>
+      </form>
+
+      <hr style="margin:12px 0;border:none;border-top:1px solid rgba(0,0,0,0.06)">
+
+      <div class="muted">Hours: Mon–Sat 8am–6pm</div>
+      <div class="muted" style="margin-top:6px">Serving docks, marinas & driveways within 30 miles.</div>
+    </aside>
+  </div>
+
+  <footer>
+    <div style="font-weight:700">Lakeside Detailing</div>
+    <div class="muted">Mobile Boat Detailing — Wash • Wax • Oxidation Removal • Toon Cleaning</div>
+    <div style="margin-top:8px"><a href="tel:REPLACE_YOUR_PHONE" class="btn" style="padding:8px 12px;font-size:14px">Call REPLACE_YOUR_PHONE</a></div>
+    <div style="margin-top:10px" class="small muted">© <span id="year"></span> Lakeside Detailing</div>
+  </footer>
+
+<script>
+  // small season rotation
+  (function(){
+    const lines = [
+      'Winter weather is here — protect your boat before damage starts.',
+      'Book a winter wash & wax — avoid spring surprise repairs.',
+      'Oxidation won’t wait — mobile compounding & polish available.',
+      'Toon cleaning keeps aluminum bright for spring launches.'
+    ];
+    let i=0;
+    const el=document.getElementById('season-line');
+    setInterval(()=>{ i=(i+1)%lines.length; el.textContent = lines[i]; }, 4000);
+  })();
+
+  // form validation
+  function validateForm(){
+    const name = document.getElementById('name').value.trim();
+    const contact = document.getElementById('contactinfo').value.trim();
+    const service = document.getElementById('service').value.trim();
+    if(!name || !contact || !service){ alert('Please fill Name, Contact, and Service fields.'); return false; }
+    // mailto form fallback: allow submit
+    setTimeout(()=>{ alert('Booking request sent — we will reach out soon.'); }, 400);
+    return true;
+  }
+
+  // current year
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
